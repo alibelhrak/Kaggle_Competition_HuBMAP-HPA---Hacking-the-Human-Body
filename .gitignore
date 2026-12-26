@@ -1,0 +1,4 @@
+.DS_Store
+
+# Keep the competition data local; do not commit or push it.
+/hubmap-organ-segmentation/
