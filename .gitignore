@@ -2,3 +2,6 @@
 
 # Keep the competition data local; do not commit or push it.
 /hubmap-organ-segmentation/
+
+# Cached images and trained models
+/work/
